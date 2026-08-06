@@ -117,6 +117,7 @@ if (process.env.NODE_ENV === "development") {
 
 // Health check
 app.get("/health", (req, res) => res.json({ status: "ok", service: "DocFast API" }));
+app.get("/", (req, res) => res.json({ status: "ok", service: "DocFast API" }));
 
 // Routes
 app.use("/api/auth", require("./routes/auth.routes"));
